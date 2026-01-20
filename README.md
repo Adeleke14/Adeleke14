@@ -1,16 +1,14 @@
-## Hi there 👋
+# 👋 Hi, I'm [Ishola Adeleke ]
 
-<!--
-**Adeleke14/Adeleke14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a cybersecurity trainee with a broad foundation across technical security, operations, and governance.
 
-Here are some ideas to get you started:
+## 🔐 Skills
+- Cybersecurity fundamentals
+- Networking
+- Threat analysis
+- Cryptography
+- Risk management
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+Please explore my repositories to see documented cybersecurity projects and learning labs.
+
